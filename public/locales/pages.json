@@ -1,0 +1,35 @@
+{
+  "pages": {
+    "en": {
+      "Absagen": "Decline",
+      "Alle Therapeutinnen": "All therapists",
+      "Alles beantwortet": "All answered",
+      "Alles ruhig — lege neue freie Termine für die kommende Woche an.": "All quiet — create new available appointments for next week.",
+      "Angefragt": "Requested",
+      "Angefragte Buchungen": "Requested bookings",
+      "Behandlungsart": "Treatment type",
+      "Bestätigen": "Confirm",
+      "Diese Woche {0} gebucht": "{0} booked this week",
+      "Frei": "Available",
+      "Freien Termin anlegen": "Create available appointment",
+      "Heute": "Today",
+      "Heute ist nichts zu bestätigen — {0} noch buchbar.": "Nothing to confirm today — {0} still bookable.",
+      "Heute kommen {0}.": "{0} coming in today.",
+      "Keine freien Termine mehr": "No more available appointments",
+      "Keine passenden freien Termine in den kommenden Tagen.": "No matching available appointments in the coming days.",
+      "Nichts offen — alle Anfragen sind beantwortet.": "Nothing pending — all requests have been answered.",
+      "Nichts offen — nächster Termin {0}": "Nothing pending — next appointment {0}",
+      "Noch frei": "Still available",
+      "Nur diese im Kalender zeigen": "Show only these in calendar",
+      "Nächster: {0}": "Next: {0}",
+      "Ohne Namen": "Unnamed",
+      "Termin buchen": "Book appointment",
+      "Therapeutin": "Therapist",
+      "Woche: {0} Termine": "Week: {0} appointments",
+      "Zu bestätigen": "To confirm",
+      "{0} wartet auf deine Bestätigung — {1} angefragt.": "{0} awaiting your confirmation — {1} requested.",
+      "✓ Bestätigen": "✓ Confirm"
+    }
+  },
+  "v": 1
+}
